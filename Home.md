@@ -7,7 +7,7 @@
 </h2>
 
 ***
-* Website : `https://music-bot-ichika-web.vercel.app`
+* Website : `https://music-bot-zafkiel-web.vercel.app`
 * Top.gg : `https://top.gg/bot/898055197102866453`
 
 ***
