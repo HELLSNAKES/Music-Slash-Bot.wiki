@@ -26,7 +26,7 @@
 /nowplay - Current song playing
 /pause - Pauses the currently playing track
 /queue - Check queue
-/resumue - Resumes the currently playing track
+/resume - Resumes the currently playing track
 /seek - Set the playing time to another positio
 /shuffle - Shuffle the guild queue songs
 /skip - Skips the current song in the queue
